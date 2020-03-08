@@ -10,25 +10,26 @@ git clone https://github.com/Yousit/YsModpack.git
 ***
 ## Linux users
 ### Arch / Manjaro Linux
-Install jdk and jfx:
+1. Install jdk and jfx:
 ```sh
 sudo pacman -S jdk8-openjdk
 sudo pacman -S java8-openjfx
 ```
-Run the game:
+2. Run the game:
 ```sh
 git clone https://github.com/Yousit/YsModpack.git
 ```
 ```sh
 cd YsModpack/1.12.2 && java -jar HMCL-3.2.149.jar
 ```
+4. Enjoy your game.
 
 ### Ubuntu Linux
-Install jdk:
+1. Install jdk:
 ```sh
 sudo apt-get install openjdk-8-jdk
 ```
-Configure environment variables:
+2. Configure environment variables:
 ```sh
 sudo vim ~/.bashrc
 ```
@@ -38,20 +39,21 @@ export JRE_HOME=${JAVA_HOME}/jre
 export CLASSPATH=.:${JAVA_HOME}/lib:${JRE_HOME}/lib
 export PATH=.:${JAVA_HOME}/bin:$PATH
 ```
-Run the game:
+3. Run the game:
 ```sh
 git clone https://github.com/Yousit/YsModpack.git
 ```
 ```sh
 cd YsModpack/1.12.2 && java -jar HMCL-3.2.149.jar
 ```
+4. Enjoy your game.
 
 ### Deepin Linux
-Install jdk:
+1. Install jdk:
 ```sh
 sudo apt-get install openjdk-8-jdk
 ```
-Configure environment variables:
+2. Configure environment variables:
 ```sh
 sudo vim ~/.bashrc
 ```
@@ -61,10 +63,11 @@ export JRE_HOME=${JAVA_HOME}/jre
 export CLASSPATH=.:${JAVA_HOME}/lib:${JRE_HOME}/lib
 export PATH=.:${JAVA_HOME}/bin:$PATH
 ```
-Run the game:
+3. Run the game:
 ```sh
 git clone https://github.com/Yousit/YsModpack.git
 ```
 ```sh
 cd YsModpack/1.12.2 && java -jar HMCL-3.2.149.jar
 ```
+4. Enjoy your game.
