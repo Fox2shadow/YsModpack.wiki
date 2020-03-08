@@ -6,7 +6,7 @@
 ```sh
 git clone https://github.com/Yousit/YsModpack.git
 ```
-3. Run hml-3.2.149.exe and enjoy the game.
+3. Run `hml-3.2.149.exe` and enjoy the game.
 ***
 ## Linux users
 ### Arch / Manjaro Linux
