@@ -1,6 +1,6 @@
 # How to install YsModpack?
 
-##Linux  
+## Linux users  
 ***
 HMCL launcher supports embedded jre, Linux users to simply install jfx1.8.
 
