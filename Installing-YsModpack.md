@@ -5,7 +5,7 @@ Download and install the jre1.8
 ```
 ```
 Download zip or Clone the git package to your computer:
-```sh
+```git
 git clone https://github.com/Yousit/YsModpack.git
 ```
 Run hml-3.2.149.exe and enjoy the game.
