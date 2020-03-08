@@ -1,0 +1,55 @@
+# How to install YsMCMP?
+
+### Arch / Manjaro Linux
+Install jdk and jfx:
+```sh
+pacman -S jdk8-openjdk
+pacman -S java8-openjfx
+```
+Run the game:
+```sh
+git clone https://github.com/Yousit/MCMP.git
+cd MCMP/Lexs\ MCMP/1.12.2 && java -jar HMCL-3.2.149.jar
+```
+
+### Ubuntu Linux
+Install jdk:
+```sh
+sudo apt-get install openjdk-8-jdk
+```
+Configure environment variables:
+```sh
+sudo vim ~/.bashrc
+```
+```sh
+export JAVA_HOME=/usr/lib/jdk/jdk1.8
+export JRE_HOME=${JAVA_HOME}/jre
+export CLASSPATH=.:${JAVA_HOME}/lib:${JRE_HOME}/lib
+export PATH=.:${JAVA_HOME}/bin:$PATH
+```
+Run the game:
+```sh
+git clone https://github.com/Yousit/MCMP.git
+cd MCMP/Lexs\ MCMP/1.12.2 && java -jar HMCL-3.2.149.jar
+```
+
+### Deepin Linux
+Install jdk:
+```sh
+sudo apt-get install openjdk-8-jdk
+```
+Configure environment variables:
+```sh
+sudo vim ~/.bashrc
+```
+```sh
+export JAVA_HOME=/usr/lib/jdk/jdk1.8
+export JRE_HOME=${JAVA_HOME}/jre
+export CLASSPATH=.:${JAVA_HOME}/lib:${JRE_HOME}/lib
+export PATH=.:${JAVA_HOME}/bin:$PATH
+```
+Run the game:
+```sh
+git clone https://github.com/Yousit/MCMP.git
+cd MCMP/Lexs\ MCMP/1.12.2 && java -jar HMCL-3.2.149.jar
+```
