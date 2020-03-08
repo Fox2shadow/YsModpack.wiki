@@ -1,4 +1,4 @@
-# How to install YsMCMP?
+# How to install YsModpack?
 
 ### Arch / Manjaro Linux
 Install jdk and jfx:
@@ -8,8 +8,8 @@ pacman -S java8-openjfx
 ```
 Run the game:
 ```sh
-git clone https://github.com/Yousit/MCMP.git
-cd MCMP/Lexs\ MCMP/1.12.2 && java -jar HMCL-3.2.149.jar
+git clone https://github.com/Yousit/YsModpack.git
+cd YsModpack/1.12.2 && java -jar HMCL-3.2.149.jar
 ```
 
 ### Ubuntu Linux
@@ -29,8 +29,8 @@ export PATH=.:${JAVA_HOME}/bin:$PATH
 ```
 Run the game:
 ```sh
-git clone https://github.com/Yousit/MCMP.git
-cd MCMP/Lexs\ MCMP/1.12.2 && java -jar HMCL-3.2.149.jar
+git clone https://github.com/Yousit/YsModpack.git
+cd YsModpack/1.12.2 && java -jar HMCL-3.2.149.jar
 ```
 
 ### Deepin Linux
@@ -50,6 +50,6 @@ export PATH=.:${JAVA_HOME}/bin:$PATH
 ```
 Run the game:
 ```sh
-git clone https://github.com/Yousit/MCMP.git
-cd MCMP/Lexs\ MCMP/1.12.2 && java -jar HMCL-3.2.149.jar
+git clone https://github.com/Yousit/YsModpack.git
+cd YsModpack/1.12.2 && java -jar HMCL-3.2.149.jar
 ```
