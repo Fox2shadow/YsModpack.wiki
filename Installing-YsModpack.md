@@ -1,7 +1,7 @@
 # How to install YsModpack?
 
 ## Windows users
-1. Download and install the jre1.8(Skip this step if you already have the JDK or jre installed):  
+1. Download and install the jre1.8 (Skip this step if you already have the JDK or jre installed):  
 2. Download zip or Clone the git package to your computer:
 ```sh
 git clone https://github.com/Yousit/YsModpack.git
