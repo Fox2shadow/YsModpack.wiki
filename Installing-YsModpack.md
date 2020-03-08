@@ -1,5 +1,5 @@
 # How to install YsModpack?
-![pic](https://raw.githubusercontent.com/linux-downey/bloc_test/master/picture/Makedown/Makedown.png)
+
 ## Windows users
 1. Download and install the jre1.8 (Skip this step if you already have the JDK or jre installed):  
 2. Download zip or Clone the git package to your computer:
