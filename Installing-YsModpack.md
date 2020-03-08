@@ -1,12 +1,12 @@
 # How to install YsModpack?
 
 ## Windows users
-Download and install the jre1.8  
-Download zip or Clone the git package to your computer:
+1. Download and install the jre1.8  
+2. Download zip or Clone the git package to your computer:
 ```sh
 git clone https://github.com/Yousit/YsModpack.git
 ```
-Run hml-3.2.149.exe and enjoy the game.
+3. Run hml-3.2.149.exe and enjoy the game.
 ***
 ## Linux users
 ### Arch / Manjaro Linux
