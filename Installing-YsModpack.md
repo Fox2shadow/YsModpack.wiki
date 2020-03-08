@@ -1,9 +1,16 @@
 # How to install YsModpack?
 
-## Linux users  
-***
-HMCL launcher supports embedded jre, Linux users to simply install jfx1.8.
+### Windows users
+Download and install the jre1.8
+```
+```
+Download zip or Clone the git package to your computer:
+```sh
+git clone https://github.com/Yousit/YsModpack.git
+```
+Run hml-3.2.149.exe and enjoy the game.
 
+### Linux users
 ### Arch / Manjaro Linux
 Install jdk and jfx:
 ```sh
