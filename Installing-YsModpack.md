@@ -5,7 +5,7 @@ Download and install the jre1.8
 ```
 ```
 Download zip or Clone the git package to your computer:
-```git
+```sh
 git clone https://github.com/Yousit/YsModpack.git
 ```
 Run hml-3.2.149.exe and enjoy the game.
@@ -20,6 +20,8 @@ pacman -S java8-openjfx
 Run the game:
 ```sh
 git clone https://github.com/Yousit/YsModpack.git
+```
+```sh
 cd YsModpack/1.12.2 && java -jar HMCL-3.2.149.jar
 ```
 
@@ -41,6 +43,8 @@ export PATH=.:${JAVA_HOME}/bin:$PATH
 Run the game:
 ```sh
 git clone https://github.com/Yousit/YsModpack.git
+```
+```sh
 cd YsModpack/1.12.2 && java -jar HMCL-3.2.149.jar
 ```
 
@@ -62,5 +66,7 @@ export PATH=.:${JAVA_HOME}/bin:$PATH
 Run the game:
 ```sh
 git clone https://github.com/Yousit/YsModpack.git
+```
+```sh
 cd YsModpack/1.12.2 && java -jar HMCL-3.2.149.jar
 ```
