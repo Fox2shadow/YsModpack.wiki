@@ -10,7 +10,7 @@ git clone https://github.com/Yousit/YsModpack.git
 ```
 Run hml-3.2.149.exe and enjoy the game.
 ***
-### Linux users
+## Linux users
 ### Arch / Manjaro Linux
 Install jdk and jfx:
 ```sh
