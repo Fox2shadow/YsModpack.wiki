@@ -24,31 +24,7 @@ cd YsModpack/1.12.2 && java -jar HMCL-3.2.149.jar
 ```
 4. Enjoy your game.
 
-### Ubuntu Linux
-1. Install jdk:
-```sh
-sudo apt-get install openjdk-8-jdk
-```
-2. Configure environment variables:
-```sh
-sudo vim ~/.bashrc
-```
-```sh
-export JAVA_HOME=/usr/lib/jdk/jdk1.8
-export JRE_HOME=${JAVA_HOME}/jre
-export CLASSPATH=.:${JAVA_HOME}/lib:${JRE_HOME}/lib
-export PATH=.:${JAVA_HOME}/bin:$PATH
-```
-3. Run the game:
-```sh
-git clone https://github.com/Yousit/YsModpack.git
-```
-```sh
-cd YsModpack/1.12.2 && java -jar HMCL-3.2.149.jar
-```
-4. Enjoy your game.
-
-### Deepin Linux
+### Debian Linux
 1. Install jdk:
 ```sh
 sudo apt-get install openjdk-8-jdk
